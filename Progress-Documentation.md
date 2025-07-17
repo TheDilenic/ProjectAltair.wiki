@@ -9,8 +9,8 @@ Here are the links for the software I'm using:
 * Virtual Machine-VirtualBox :
 * Ubuntu ISO-24.04 :
 * Git :
-* ROS-Jazzy-Jalico :
-* Gazebo-Harmonic
+* ROS-Jazzy-Jalico : https://docs.ros.org/en/jazzy/Installation/Ubuntu-Install-Debs.html
+* Gazebo-Harmonic : https://gazebosim.org/docs/harmonic/install_ubuntu/
 
 And here are links to the youtube videos I followed:
 
