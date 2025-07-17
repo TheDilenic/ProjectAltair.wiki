@@ -5,9 +5,11 @@ I don't know which kind of Gazebo I should be running because the code in the tu
 So entering `sudo apt install ros-jazzy-gazebo-ros-pkgs` results in this error message.
 <img width="802" height="133" alt="Screenshot 2025-07-17 213446" src="https://github.com/user-attachments/assets/28b61a74-a1d7-49f7-babb-774cba4285b0" />
 
-On another note, this helped me upgrade stuff that wasn't upgraded by `sudo apt upgrade`
+\
+On another note, this helped me upgrade stuff that wasn't upgraded by `sudo apt upgrade`.
 
 https://askubuntu.com/questions/1181852/why-are-upgradable-packages-not-upgraded \
+
 Using `sudo apt-get install --only-upgrade <packagename>` let me upgrade the unupgradable.
 
 <br/><br/><br/>
