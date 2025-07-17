@@ -1,4 +1,4 @@
-Having a hard time install Gazebo   [ 18/7/25 ]
+Having a hard time install Gazebo   [ 17/7/25 ]
 ----------------------------------
 I don't know which kind of Gazebo I should be running because the code in the tutorial doesn't work so I'm just using Gazebo Harmonic now but I don't know how to continue.
 
@@ -11,6 +11,8 @@ On another note, this helped me upgrade stuff that wasn't upgraded by `sudo apt 
 https://askubuntu.com/questions/1181852/why-are-upgradable-packages-not-upgraded 
 
 Using `sudo apt-get install --only-upgrade <packagename>` let me upgrade the unupgradable.
+<br/>
+I might have to try making other/reinstalling the VM and downgrade to Ubuntu 22.04 to see if its easier.
 
 <br/><br/><br/>
 Installed ROS and VM   [ 17/7/25 ]
