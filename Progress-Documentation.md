@@ -1,3 +1,12 @@
+Having a hard time install Gazebo   [ 18/7/25 ]
+----------------------------------
+I don't know which kind of Gazebo I should be running because the code in the tutorial doesn't work so I'm just using Gazebo Harmonic now but I don't know how to continue.
+
+So entering `sudo apt install ros-jazzy-gazebo-ros-pkgs` results in this error message.
+<img width="802" height="133" alt="Screenshot 2025-07-17 213446" src="https://github.com/user-attachments/assets/28b61a74-a1d7-49f7-babb-774cba4285b0" />
+
+
+<br/><br/><br/>
 Installed ROS and VM   [ 17/7/25 ]
 ----------------------------------
 I just installed them and it was confusing?? i guess but it worked out in the end.
