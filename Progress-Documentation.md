@@ -1,4 +1,4 @@
-Installed ROS and VM  - [ 17/7/25 ]
+Installed ROS and VM   [ 17/7/25 ]
 ----------------------------------
 I just installed them and it was confusing?? i guess but it worked out in the end.
 
