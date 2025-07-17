@@ -20,3 +20,31 @@ Additional Sites:
 * https://www.youtube.com/watch?v=s6KTbytdNgs&t=66s&ab_channel=CameronMcKenzie - To configure GitHub SSH
 
 
+
+<br/><br/><br/>
+Concept Design [ Earlier half of 2025 ]
+----------------------------------
+![6325428435853363926](https://github.com/user-attachments/assets/bedf7570-251a-4fb9-aafa-b51f87876897)
+
+Simple wheel placement. Differential Drive Robot with 4 auxiliary wheels
+<br/><br/><br/>
+
+![6325428435853363925](https://github.com/user-attachments/assets/72edfa04-a3a8-46bb-b01f-2b0b1f718ac8)
+
+Layering plan. Each layer would hold specific components with general storage at the top layers. No fixed height yet.
+<br/><br/><br/>
+
+![6325428435853363927](https://github.com/user-attachments/assets/1e7089c7-8036-414a-a0d2-86ee3c26b7cf)
+
+Simplified To-Do Plan.
+<br/><br/><br/>
+
+![6325428435853363929](https://github.com/user-attachments/assets/7027fce7-36da-4630-8fc9-9e6611a2b69d)
+
+Door measurements to gauge maximum robot size.
+<br/><br/><br/>
+
+![6325428435853363928](https://github.com/user-attachments/assets/de38654f-2387-4da5-b8ac-d62330c1f8f0)
+
+Current problems I'm facing at this point in time.
+<br/><br/><br/>
