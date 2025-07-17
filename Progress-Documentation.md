@@ -13,7 +13,7 @@ https://askubuntu.com/questions/1181852/why-are-upgradable-packages-not-upgraded
 Using `sudo apt-get install --only-upgrade <packagename>` let me upgrade the unupgradable.
 <br/><br/>
 
-I might have to try making other/reinstalling the VM and downgrade to Ubuntu 22.04 to see if its easier.
+I might have to try making another/reinstalling the VM and downgrade to Ubuntu 22.04 to see if its easier.
 
 <br/><br/><br/>
 Installed ROS and VM   [ 17/7/25 ]
