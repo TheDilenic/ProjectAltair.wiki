@@ -11,7 +11,8 @@ On another note, this helped me upgrade stuff that wasn't upgraded by `sudo apt 
 https://askubuntu.com/questions/1181852/why-are-upgradable-packages-not-upgraded 
 
 Using `sudo apt-get install --only-upgrade <packagename>` let me upgrade the unupgradable.
-<br/>
+<br/><br/>
+
 I might have to try making other/reinstalling the VM and downgrade to Ubuntu 22.04 to see if its easier.
 
 <br/><br/><br/>
