@@ -39,7 +39,7 @@ Additional Sites:
 * https://www.youtube.com/watch?v=s6KTbytdNgs&t=66s&ab_channel=CameronMcKenzie - To configure GitHub SSH
 
 <br/>
-Finished 2/23 of 'Building a Mobile Robot' playlist by Articulated Robotics.
+Finished 2/23 of 'Building a mobile robot' playlist by Articulated Robotics.
 
 
 
