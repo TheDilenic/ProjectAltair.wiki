@@ -7,7 +7,7 @@ So entering `sudo apt install ros-jazzy-gazebo-ros-pkgs` results in this error m
 
 On another note, this helped me upgrade stuff that wasn't upgraded by `sudo apt upgrade`
 
-https://askubuntu.com/questions/1181852/why-are-upgradable-packages-not-upgraded\
+https://askubuntu.com/questions/1181852/why-are-upgradable-packages-not-upgraded \
 Using `sudo apt-get install --only-upgrade <packagename>` let me upgrade the unupgradable.
 
 <br/><br/><br/>
