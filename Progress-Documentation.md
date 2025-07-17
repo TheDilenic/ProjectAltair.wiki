@@ -1,5 +1,5 @@
-Installed ROS and VM
--
+Installed ROS and VM [ 17/7/25 ]
+--
 I just installed them and it was confusing?? i guess but it worked out in the end.
 
 Ubuntu,ROS and Gazebo version have to be compatible or else it won't work.
