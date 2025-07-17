@@ -17,5 +17,6 @@ And here are links to the youtube playlists I will be following for the base pro
 
 Additional Sites:
 * https://github.com/sutd-robotics/virtualbox-ubuntu-ros?tab=readme-ov-file
+* https://www.youtube.com/watch?v=s6KTbytdNgs&t=66s&ab_channel=CameronMcKenzie - To configure GitHub SSH
 
 
