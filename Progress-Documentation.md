@@ -33,6 +33,9 @@ The problem was a spelling mistake. ._.
 
 Remember to add `echo "source /opt/ros/humble/setup.bash" >> ~/.bashrc` so I don't to keep typing it everytime.
 
+Now I can't open Gazebo for some reason. 
+Here's how to fix that: https://robotics.stackexchange.com/questions/29333/ubuntu-22-04-and-gazebo-classic-not-working
+
 
 <br/><br/><br/>
 Having a hard time install Gazebo   [ 17/7/25 ]
