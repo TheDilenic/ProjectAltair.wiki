@@ -11,6 +11,10 @@ Now I'm trying to find a solution for this.
 
 Here was the solution. @https://stackoverflow.com/questions/47806576/username-is-not-in-the-sudoers-file-this-incident-will-be-reported
 
+Since I changed Ubuntu versions, I had to switch to install Ros Humble instead. This meant I might have to change the gazebo version too.
+* ROS-Humble-Hawkbills : https://docs.ros.org/en/humble/Installation/Ubuntu-Install-Debs.html
+* Gazebo-Fortress : https://gazebosim.org/docs/fortress/install_ubuntu/#binary-installation-on-ubuntu
+
 
 <br/><br/><br/>
 Having a hard time install Gazebo   [ 17/7/25 ]
