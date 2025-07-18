@@ -1,3 +1,14 @@
+<br/><br/><br/>
+Brand new problems   [ 18/7/25 ]
+----------------------------------
+Installed a new VM with Ubuntu 22.04, however, there was a new problem.
+
+<img width="619" height="57" alt="Screenshot 2025-07-18 130307" src="https://github.com/user-attachments/assets/be30c6ba-cff2-4675-ad7e-166029dfdafc" />
+
+Now I'm trying to find a solution for this.
+
+
+<br/><br/><br/>
 Having a hard time install Gazebo   [ 17/7/25 ]
 ----------------------------------
 I don't know which kind of Gazebo I should be running because the code in the tutorial doesn't work so I'm just using Gazebo Harmonic now but I don't know how to continue.
