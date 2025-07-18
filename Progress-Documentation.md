@@ -17,6 +17,8 @@ Since I changed Ubuntu versions, I had to switch to install Ros Humble instead. 
 
 `sudo apt install ros-jazzy-gazebo-ros-pkgs` THIS NOW WORKS. FINALLLLYYYY.
 
+New SSH keys are required to link new devices/platforms to my github SSH.
+
 
 <br/><br/><br/>
 Having a hard time install Gazebo   [ 17/7/25 ]
