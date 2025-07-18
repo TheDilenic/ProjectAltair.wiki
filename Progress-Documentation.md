@@ -31,6 +31,8 @@ I don't even know now. Changing the project name didn't fix it
 
 The problem was a spelling mistake. ._.
 
+Remember to add `echo "source /opt/ros/humble/setup.bash" >> ~/.bashrc` so I don't to keep typing it everytime.
+
 
 <br/><br/><br/>
 Having a hard time install Gazebo   [ 17/7/25 ]
