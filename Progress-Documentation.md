@@ -34,10 +34,24 @@ The problem was a spelling mistake. ._.
 Remember to add `echo "source /opt/ros/humble/setup.bash" >> ~/.bashrc` so I don't have to keep typing it everytime.
 
 Now I can't open Gazebo for some reason. <-- Very big problem
+<br/>
+
+Turns out, I could've used Ubuntu 24.04, ROS Jazzy and Gazebo Harmonic this whole time. I just had to watch this:
+-https://www.youtube.com/watch?v=fH4gkIFZ6W8&list=PLunhqkrRNRhYAffV8JDiFOatQXuU-NnxT&index=23&ab_channel=ArticulatedRobotics
+
+I can't believe I didn't see this sooner. 
+So basically, previously I was trying to use ROS Humble/Jazzy to connect to Old Gaze ('Classic Gazebo') which was supposed to connect to the new Ignition Gazebo. 
+The mismatch of versions was the cause of my problems which I fortunately am able to fix quite quickly.
+
+So I switched back to the previous Ubuntu 24.04 VM and my ROS-Gazebo connection finally works.
+
+<img width="1210" height="665" alt="gazebo finally works" src="https://github.com/user-attachments/assets/9c621248-43ed-40a9-90d2-591bbf031792" />
+
+Now I can start on furthering my progress.
 
 
 <br/><br/><br/>
-Having a hard time install Gazebo   [ 17/7/25 ]
+Having a hard time installing Gazebo   [ 17/7/25 ]
 ----------------------------------
 I don't know which kind of Gazebo I should be running because the code in the tutorial doesn't work so I'm just using Gazebo Harmonic now but I don't know how to continue.
 
@@ -80,7 +94,9 @@ Additional Sites:
 <br/>
 Finished 2/23 of 'Building a mobile robot' playlist by Articulated Robotics.
 
+<img width="1184" height="667" alt="Screenshot 2025-07-18 235308" src="https://github.com/user-attachments/assets/68e6ff61-aca7-49a3-8046-2c038b65467e" />
 
+A working basic model on RViz2 with simple wheel control.
 
 <br/><br/><br/>
 Concept Design [ Earlier half of 2025 ]
