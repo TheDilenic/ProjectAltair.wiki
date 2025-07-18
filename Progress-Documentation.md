@@ -47,6 +47,7 @@ So I switched back to the previous Ubuntu 24.04 VM and my ROS-Gazebo connection 
 
 <img width="1210" height="665" alt="gazebo finally works" src="https://github.com/user-attachments/assets/9c621248-43ed-40a9-90d2-591bbf031792" />
 
+
 Now I can start on furthering my progress.
 
 
@@ -95,6 +96,7 @@ Additional Sites:
 Finished 2/23 of 'Building a mobile robot' playlist by Articulated Robotics.
 
 <img width="1184" height="667" alt="Screenshot 2025-07-18 235308" src="https://github.com/user-attachments/assets/68e6ff61-aca7-49a3-8046-2c038b65467e" />
+
 
 A working basic model on RViz2 with simple wheel control.
 
