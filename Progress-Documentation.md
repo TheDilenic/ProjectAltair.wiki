@@ -1,5 +1,5 @@
 <br/><br/><br/>
-Brand new problems   [ 18/7/25 ]
+Brand new problems & fixes   [ 18/7/25 ]
 ----------------------------------
 Installed a new VM with Ubuntu 22.04, however, there was a new problem.
 
@@ -14,6 +14,8 @@ Here was the solution. @https://stackoverflow.com/questions/47806576/username-is
 Since I changed Ubuntu versions, I had to switch to install Ros Humble instead. This meant I might have to change the gazebo version too.
 * ROS-Humble-Hawkbills : https://docs.ros.org/en/humble/Installation/Ubuntu-Install-Debs.html
 * Gazebo-Fortress : https://gazebosim.org/docs/fortress/install_ubuntu/#binary-installation-on-ubuntu
+
+`sudo apt install ros-jazzy-gazebo-ros-pkgs` THIS NOW WORKS. FINALLLLYYYY.
 
 
 <br/><br/><br/>
