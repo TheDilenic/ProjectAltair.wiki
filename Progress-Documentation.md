@@ -15,7 +15,7 @@ Since I changed Ubuntu versions, I had to switch to install Ros Humble instead. 
 * ROS-Humble-Hawkbills : https://docs.ros.org/en/humble/Installation/Ubuntu-Install-Debs.html
 * Gazebo-Fortress : https://gazebosim.org/docs/fortress/install_ubuntu/#binary-installation-on-ubuntu
 
-`sudo apt install ros-jazzy-gazebo-ros-pkgs` THIS NOW WORKS. FINALLLLYYYY.
+`sudo apt install ros-humble-gazebo-ros-pkgs` THIS NOW WORKS. FINALLLLYYYY.
 
 New SSH keys are required to link new devices/platforms to my github SSH.
 
@@ -31,10 +31,9 @@ I don't even know now. Changing the project name didn't fix it
 
 The problem was a spelling mistake. ._.
 
-Remember to add `echo "source /opt/ros/humble/setup.bash" >> ~/.bashrc` so I don't to keep typing it everytime.
+Remember to add `echo "source /opt/ros/humble/setup.bash" >> ~/.bashrc` so I don't have to keep typing it everytime.
 
-Now I can't open Gazebo for some reason. 
-Here's how to fix that: https://robotics.stackexchange.com/questions/29333/ubuntu-22-04-and-gazebo-classic-not-working
+Now I can't open Gazebo for some reason. <-- Very big problem
 
 
 <br/><br/><br/>
