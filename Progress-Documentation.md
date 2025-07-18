@@ -19,6 +19,14 @@ Since I changed Ubuntu versions, I had to switch to install Ros Humble instead. 
 
 New SSH keys are required to link new devices/platforms to my github SSH.
 
+Also remember to add `sudo apt install ros-humble-xacro ros-humble-joint-state-publisher-gui`
+
+<br/>
+
+<img width="727" height="218" alt="Screenshot 2025-07-18 141114" src="https://github.com/user-attachments/assets/c8819567-4821-4392-874a-7d4693a867ac" />
+
+I don't even know now. Changing the project name didn't fix it
+
 
 <br/><br/><br/>
 Having a hard time install Gazebo   [ 17/7/25 ]
