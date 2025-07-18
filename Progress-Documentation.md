@@ -27,6 +27,10 @@ Also remember to add `sudo apt install ros-humble-xacro ros-humble-joint-state-p
 
 I don't even know now. Changing the project name didn't fix it
 
+<img width="479" height="51" alt="Screenshot 2025-07-18 142820" src="https://github.com/user-attachments/assets/6d3c794d-9e2a-47c2-9b4e-81b6e8ee6f2d" />
+
+The problem was a spelling mistake. ._.
+
 
 <br/><br/><br/>
 Having a hard time install Gazebo   [ 17/7/25 ]
