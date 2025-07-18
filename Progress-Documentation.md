@@ -7,6 +7,10 @@ Installed a new VM with Ubuntu 22.04, however, there was a new problem.
 
 Now I'm trying to find a solution for this.
 
+<img width="497" height="260" alt="Screenshot 2025-07-18 130547" src="https://github.com/user-attachments/assets/2333b830-4abf-4fa0-925f-bb649004ceb9" />
+
+Here was the solution. @https://stackoverflow.com/questions/47806576/username-is-not-in-the-sudoers-file-this-incident-will-be-reported
+
 
 <br/><br/><br/>
 Having a hard time install Gazebo   [ 17/7/25 ]
