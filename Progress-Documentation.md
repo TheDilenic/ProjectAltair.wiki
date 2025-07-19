@@ -8,7 +8,7 @@ The model colours is still there so I don't think I need to add references and l
 Right now I can't control the robot using teleop. 
 Trying to fix it by updating to new ROS/Gazebo format.
 
-<img width="902" height="352" alt="Screenshot 2025-07-19 144530" src="https://github.com/user-attachments/assets/d2fac31f-5181-48ac-b8df-16e5943cc705" />
+<img width="451" height="176" alt="Screenshot 2025-07-19 144530" src="https://github.com/user-attachments/assets/d2fac31f-5181-48ac-b8df-16e5943cc705" />
 
 
 But adding this causes a new problem.
@@ -44,6 +44,12 @@ Code Source: https://www.reddit.com/r/ROS/comments/19dcfk8/robot_doesnt_move_usi
 Now at least I can move the robot now.
 
 https://github.com/user-attachments/assets/f23fa3ff-6766-43f6-84c5-ffcbaa4b6b96
+
+Removed friction from caster wheel
+
+https://github.com/user-attachments/assets/a4c78563-6fc2-401b-b04b-624cdc4de04d
+
+
 
 
 
