@@ -25,11 +25,29 @@ Had a brief problem where the robot would fall through the ground, because there
 So I set the world creation to the default world, which had a ground plane already set.
 
 <br/>
-I still can't control the robot using `teleop_twist_keyboard` .
+I still can't control the robot using `teleop_twist_keyboard`.
 
 My keyboard inputs are recognised and the `/cmd_vel` output is read.
 
 But it doesn't transfer over to gazebo for some reason.
+
+So the problem was that I put `/diff_cont/cmd_vel_unstamped` as a ROS topic name in my files, but there's nothing in the code which links to it.
+
+That's why the robot couldn't move, its because `/cmd_vel` was being sent to a non-existant file.
+
+Thanks to this code `ros2 run teleop_twist_keyboard teleop_twist_keyboard --ros-args -r cmd_vel:=/diff_cont/cmd_vel_unstamped`, which remapped the topic that I realised I just had to change the original topic in `gz_bridge.yaml`.
+
+Code Source: https://www.reddit.com/r/ROS/comments/19dcfk8/robot_doesnt_move_using_teleop_twist_keyboard/
+
+Now at least I can move the robot now.
+
+https://github.com/user-attachments/assets/f23fa3ff-6766-43f6-84c5-ffcbaa4b6b96
+
+
+
+
+
+
 
 <br/><br/><br/>
 Brand new problems & fixes   [ 18/7/25 ]
