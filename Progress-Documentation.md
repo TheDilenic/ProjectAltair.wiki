@@ -15,16 +15,20 @@ But adding this causes a new problem.
 
 <img width="813" height="87" alt="Screenshot 2025-07-19 144326" src="https://github.com/user-attachments/assets/d66bb367-14e5-46da-8671-4677da8aac99" />
 
-The problem was incorrect yaml syntax.
-I changed the indentation in `gz_bridge.yaml` file to spaces instead of tabs and added `-` to the top row of every new topic.
+The problem was incorrect yaml syntax.\
+I changed the indentation in `gz_bridge.yaml` file to spaces instead of tabs and added `-` to the top row of every new topic.\
 So that's fixed now.
 
 <br/>
-Had a brief problem where the robot would fall through the ground. 
+Had a brief problem where the robot would fall through the ground, because there was none.
+
 So I set the world creation to the default world, which had a ground plane already set.
 
 <br/>
-I still can't control the robot using `teleop_twist_keyboard`. My keyboard inputs are recognised and the `/cmd_vel` output is read.
+I still can't control the robot using `teleop_twist_keyboard` .
+
+My keyboard inputs are recognised and the `/cmd_vel` output is read.
+
 But it doesn't transfer over to gazebo for some reason.
 
 <br/><br/><br/>
