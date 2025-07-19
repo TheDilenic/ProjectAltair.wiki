@@ -31,6 +31,9 @@ My keyboard inputs are recognised and the `/cmd_vel` output is read.
 
 But it doesn't transfer over to gazebo for some reason.
 
+<img width="73" height="111" alt="Screenshot 2025-07-19 173004" src="https://github.com/user-attachments/assets/a0a2cbe2-f6fd-42c6-af82-4c01e764dd8e" />
+
+
 So the problem was that I put `/diff_cont/cmd_vel_unstamped` as a ROS topic name in my files, but there's nothing in the code which links to it.
 
 That's why the robot couldn't move, its because `/cmd_vel` was being sent to a non-existant file.
@@ -41,13 +44,21 @@ that I realised that I just had to change the original topic in `gz_bridge.yaml`
 
 Code Source: https://www.reddit.com/r/ROS/comments/19dcfk8/robot_doesnt_move_using_teleop_twist_keyboard/
 
+<br/>
 Now at least I can move the robot now.
 
 https://github.com/user-attachments/assets/f23fa3ff-6766-43f6-84c5-ffcbaa4b6b96
 
+<br/>
 Removed friction from caster wheel
 
 https://github.com/user-attachments/assets/a4c78563-6fc2-401b-b04b-624cdc4de04d
+
+<br/>
+RViz Odom and Gazebo simultaneous run. RViz view can be used for real-life robots too.
+
+
+https://github.com/user-attachments/assets/363e1828-0440-483d-a88d-36780fbad62f
 
 
 
