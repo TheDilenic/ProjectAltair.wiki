@@ -5,6 +5,16 @@ It works :D.
 
 The model colours is still there so I don't think I need to add references and link it to Gazebo.
 
+Right now I can't control the robot using teleop. 
+Trying to fix it by updating to new ROS/Gazebo format.
+
+<img width="902" height="352" alt="Screenshot 2025-07-19 144530" src="https://github.com/user-attachments/assets/d2fac31f-5181-48ac-b8df-16e5943cc705" />
+
+
+But adding this causes a new problem.
+
+<img width="813" height="87" alt="Screenshot 2025-07-19 144326" src="https://github.com/user-attachments/assets/d66bb367-14e5-46da-8671-4677da8aac99" />
+
 
 <br/><br/><br/>
 Brand new problems & fixes   [ 18/7/25 ]
