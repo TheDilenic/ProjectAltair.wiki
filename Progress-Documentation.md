@@ -35,7 +35,9 @@ So the problem was that I put `/diff_cont/cmd_vel_unstamped` as a ROS topic name
 
 That's why the robot couldn't move, its because `/cmd_vel` was being sent to a non-existant file.
 
-Thanks to this code `ros2 run teleop_twist_keyboard teleop_twist_keyboard --ros-args -r cmd_vel:=/diff_cont/cmd_vel_unstamped`, which remapped the topic that I realised I just had to change the original topic in `gz_bridge.yaml`.
+Thanks to this code `ros2 run teleop_twist_keyboard teleop_twist_keyboard --ros-args -r cmd_vel:=/diff_cont/cmd_vel_unstamped`, which remapped the topic,
+
+that I realised that I just had to change the original topic in `gz_bridge.yaml` to `cmd_vel` so it'll match.
 
 Code Source: https://www.reddit.com/r/ROS/comments/19dcfk8/robot_doesnt_move_using_teleop_twist_keyboard/
 
