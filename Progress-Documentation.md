@@ -1,7 +1,7 @@
 <br/><br/><br/>
 Gazebo Robot Simulation   [ 19/7/25 ]
 ----------------------------------
-It works :D.
+Gazebo works :D.
 
 The model colours is still there so I don't think I need to add references and link it to Gazebo.
 
@@ -62,6 +62,8 @@ https://github.com/user-attachments/assets/363e1828-0440-483d-a88d-36780fbad62f
 
 
 
+<br/>
+Finished 3/23 of 'Building a mobile robot' playlist by Articulated Robotics.
 
 
 
