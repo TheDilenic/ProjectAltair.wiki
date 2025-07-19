@@ -1,4 +1,12 @@
 <br/><br/><br/>
+Gazebo Robot Simulation   [ 19/7/25 ]
+----------------------------------
+It works :D.
+
+The model colours is still there so I don't think I need to add references and link it to Gazebo.
+
+
+<br/><br/><br/>
 Brand new problems & fixes   [ 18/7/25 ]
 ----------------------------------
 Installed a new VM with Ubuntu 22.04, however, there was a new problem.
