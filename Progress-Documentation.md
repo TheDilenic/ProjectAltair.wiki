@@ -1,4 +1,20 @@
 <br/><br/><br/>
+Motor Custom L-Bracket Design (v1)  [ 21/7/25 ]
+----------------------------------
+
+Used SolidWorks. No interference was detected.
+
+<img width="382" height="300" alt="normal L_Bracket_v1 with motor" src="https://github.com/user-attachments/assets/30b0ffb1-9aeb-4085-beeb-5800d9833a9c" /> <img width="440" height="300" alt="L_Bracket_v1" src="https://github.com/user-attachments/assets/f6af8b9f-96eb-449d-bdb0-65e2fea7caf2" />
+
+L-Bracket w/ motor and w/o motor.
+
+<br/>
+
+<img width="1100" height="385" alt="asdf" src="https://github.com/user-attachments/assets/512d6280-02d7-48e5-bb18-974d6c8610a3" />
+
+Also made a split version to reduce printing time.
+
+<br/><br/><br/>
 Gazebo Robot Simulation   [ 19/7/25 ]
 ----------------------------------
 Gazebo works :D.
