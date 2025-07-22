@@ -26,7 +26,15 @@ From: http://nciind.com/products/647-6712
 
 Made a simple CAD draft of the robot. Wheel mounting and electronics will be put later after finalising.
 
-I still need to find a 
+I still need to find a wheel size of around 10cm-13cm in diameter and a reliable method to mount.
+
+I also need auxiliary wheels to help balance the robot.
+
+
+
+
+
+
 
 <br/><br/><br/>
 Motor Custom L-Bracket Design (v1)  [ 21/7/25 ]
