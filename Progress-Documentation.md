@@ -26,11 +26,11 @@ From: http://nciind.com/products/647-6712
 
 Made a simple CAD draft of the robot. Wheel mounting and electronics will be put later after finalising.
 
-I still need to find a wheel size of around 10cm-13cm in diameter and a reliable method to mount.
+I still need to find a wheel size of around 100mm-130mm in diameter and a reliable method to mount.
 
-I also need auxiliary wheels to help balance the robot.
+I also need auxiliary(caster) wheels to help balance the robot.
 
-
+A 100mm wheel will result in a 82mm distance from the ground to the bottom of the robot. Any caster wheels to be added will need to be within that size range and may need washers to adjust the height.
 
 
 
