@@ -1,4 +1,34 @@
 <br/><br/><br/>
+RPLidar Testing [ 22/7/25 ]
+----------------------------------
+
+Testing using a simple circuit. The LIDAR spins but white smoke comes out of both power supply and the lidar.
+
+Hope the Lidar isn't damaged now. There might be too much current or voltage supplied. Will need to check.
+
+RPLidar Specifications:
+* Model: A1M8-R5
+* Voltage: 5V
+* Current: 100mA
+Lidar Documentation Site: https://www.slamtec.com/en/Support#rplidar-a-series
+
+
+I went on to design the basic frame of my robot.
+
+Using this as my base frame. I will upgrade to an aluminium frame or another custom plastic frame but this will do for now.
+
+<img width="457" height="210" alt="Screenshot 2025-07-22 150702" src="https://github.com/user-attachments/assets/9fef2b95-e5a7-41b5-9b0a-d82e92ab9228" />
+
+From: http://nciind.com/products/647-6712
+<br/>
+
+<img width="621" height="339" alt="frame v1" src="https://github.com/user-attachments/assets/71e0c2c6-b76c-4e4d-8b2d-579f2e61a758" />
+
+Made a simple CAD draft of the robot. Wheel mounting and electronics will be put later after finalising.
+
+I still need to find a 
+
+<br/><br/><br/>
 Motor Custom L-Bracket Design (v1)  [ 21/7/25 ]
 ----------------------------------
 
