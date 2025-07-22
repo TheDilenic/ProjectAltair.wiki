@@ -33,6 +33,20 @@ I also need auxiliary(caster) wheels to help balance the robot.
 A 100mm wheel will result in a 82mm distance from the ground to the bottom of the robot. Any caster wheels to be added will need to be within that size range and may need washers to adjust the height.
 
 
+I retested the Lidar, this time powered by USB cable(provides 5V), and connected another wire to the MTR CTRL terminal.
+It works now.(Spins at least)
+
+https://github.com/user-attachments/assets/6b0384b9-f700-470d-93e6-397e1e7ff0e6
+
+Next up, we need to test whether its able to receive Lidar Sensor signals & data.
+
+
+
+Then I printed the motor L-Bracket to test size specifications and the hole are smaller then what I had designed.\
+I assume it must be a printer calibration error so I'll increase the hole sizes in CAD to counter it.
+
+![IMG_20250722_205617](https://github.com/user-attachments/assets/4c9a6245-63ca-4a38-90fc-a1a7a3c45d40)
+
 
 
 
