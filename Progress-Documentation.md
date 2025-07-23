@@ -8,17 +8,22 @@ Print Offsets and the X-Axis gantry being unable to move, I troubleshooted the p
 
 Unless I found that the ends of the belt were stopping the print head from moving.
 
-![6053319146432743104](https://github.com/user-attachments/assets/429242b8-ecc7-48a9-913a-e1a814d3d680)
+<img src="https://github.com/user-attachments/assets/429242b8-ecc7-48a9-913a-e1a814d3d680" alt="belt_error" height="400" width="400" />
 
-So I adjusted it so that it shouldn't interuppt printing anytime soon.
+
+So I adjusted it so that it shouldn't interupt printing anytime soon.
 <br/>
 
 Then I added a gap at the bottom of the L-Bracket to make it easier to see whether the screws are going in.
-![6055570946246427894](https://github.com/user-attachments/assets/af85c9da-4d5e-486d-83a0-12c8b4d3c141)
+
+<img src="https://github.com/user-attachments/assets/af85c9da-4d5e-486d-83a0-12c8b4d3c141" alt="bracket_gap" height="400" width="400" />
+
 
 
 And the counterbore holes are there so that the screws will fit in nicer.
-![Uploading 6055570946246427893.jpg…]()
+
+<img src="https://github.com/user-attachments/assets/e0b3fb5c-8797-40ae-adc6-453e8ced95a6" alt="bracket_fits" height="400" width="400" />
+
 
 I attached all the pieces to test out on the motor and they all fit somewhat nicely.
 
@@ -32,6 +37,9 @@ RPLidar Testing [ 22/7/25 ]
 Testing using a simple circuit. The LIDAR spins but white smoke comes out of both power supply and the lidar.
 
 Hope the Lidar isn't damaged now. There might be too much current or voltage supplied. Will need to check.
+
+> [!CAUTION]
+> Do not overload electronics over its intended voltage/current capacity. Check before powering it.
 
 RPLidar Specifications:
 * Model: A1M8-R5
@@ -72,7 +80,7 @@ Next up, we need to test whether its able to receive Lidar Sensor signals & data
 Then I printed the motor L-Bracket to test size specifications and the hole are smaller then what I had designed.\
 I assume it must be a printer calibration error so I'll increase the hole sizes in CAD to counter it.
 
-![IMG_20250722_205617](https://github.com/user-attachments/assets/4c9a6245-63ca-4a38-90fc-a1a7a3c45d40)
+<img src="https://github.com/user-attachments/assets/4c9a6245-63ca-4a38-90fc-a1a7a3c45d40" alt="bracket_testing" height="400" width="400" />
 
 
 
