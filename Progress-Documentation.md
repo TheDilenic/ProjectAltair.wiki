@@ -1,4 +1,31 @@
 <br/><br/><br/>
+3D Printing Day [ 23/7/25 ]
+----------------------------------
+
+At first, I tried to print an adjusted version of the L-Bracket but the 3D printer kept misprinting the entire time.
+
+Print Offsets and the X-Axis gantry being unable to move, I troubleshooted the problem the entire day.
+
+Unless I found that the ends of the belt were stopping the print head from moving.
+
+![6053319146432743104](https://github.com/user-attachments/assets/429242b8-ecc7-48a9-913a-e1a814d3d680)
+
+So I adjusted it so that it shouldn't interuppt printing anytime soon.
+<br/>
+
+Then I added a gap at the bottom of the L-Bracket to make it easier to see whether the screws are going in.
+![6055570946246427894](https://github.com/user-attachments/assets/af85c9da-4d5e-486d-83a0-12c8b4d3c141)
+
+
+And the counterbore holes are there so that the screws will fit in nicer.
+![Uploading 6055570946246427893.jpg…]()
+
+I attached all the pieces to test out on the motor and they all fit somewhat nicely.
+
+P.S I also ordered a couple of caster wheels to put on the robot frame.
+
+
+<br/><br/><br/>
 RPLidar Testing [ 22/7/25 ]
 ----------------------------------
 
