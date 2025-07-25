@@ -1,4 +1,42 @@
 <br/><br/><br/>
+Starting construction on robot frame [ 24/07/25 ]
+----------------------------------
+
+
+Printed remaining L bracket and it's parts
+
+Screwed put onto the motors
+
+
+Looked for wheel attachment method
+I was planning to make/buy wheel hubs to attach to 3d printed wheels
+
+Until I remembered I have spare wheels from worldskills and roboclash
+
+So I have 2 wheel variants now
+Omni-wheel and a basic wheel
+
+The sizes are different so the method of attaching caster wheels needs to account for it
+
+
+I then drilled and melted some holes into the frame to allow the zip ties and wiring to go through
+
+Then my caster wheel arrived and it's way shorter than the basic wheel.
+
+I was about to 3d print height adjustments when my dad suggested to use bolts and nuts for an easier height adjustment mechanism.
+
+So I assembled the frame halfway.
+
+
+I will focus on electrical and software components again soon.
+
+
+
+
+
+
+
+<br/><br/><br/>
 3D Printing Day [ 23/7/25 ]
 ----------------------------------
 
@@ -11,7 +49,7 @@ Unless I found that the ends of the belt were stopping the print head from movin
 <img src="https://github.com/user-attachments/assets/429242b8-ecc7-48a9-913a-e1a814d3d680" alt="belt_error" height="400" width="400" />
 
 
-So I adjusted it so that it shouldn't interupt printing anytime soon.
+So I adjusted it so that it shouldn't interrupt printing anytime soon.
 <br/>
 
 Then I added a gap at the bottom of the L-Bracket to make it easier to see whether the screws are going in.
