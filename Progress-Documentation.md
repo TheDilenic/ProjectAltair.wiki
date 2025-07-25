@@ -25,20 +25,20 @@ Omni-wheel and a basic wheel
 
 Then my caster wheel arrived and it's way shorter than the basic wheel.
 
-![1000061595](https://github.com/user-attachments/assets/ae1137ea-8ac1-44b9-8fd5-466bf60aea5f)
+![1000061594](https://github.com/user-attachments/assets/c1e0bfeb-04cf-4790-a11b-6f874ad90d55)
 
 
 
 The sizes are different so the method of attaching caster wheels needs to account for it
 
-![1000061594](https://github.com/user-attachments/assets/c1e0bfeb-04cf-4790-a11b-6f874ad90d55)
+
+![1000061596](https://github.com/user-attachments/assets/2086af64-cf38-4a9a-8141-48750292ae8c)
 
 
 
 I then drilled and melted some holes into the frame to allow the zip ties and wiring to go through
 
-
-![1000061596](https://github.com/user-attachments/assets/2086af64-cf38-4a9a-8141-48750292ae8c)
+![1000061595](https://github.com/user-attachments/assets/ae1137ea-8ac1-44b9-8fd5-466bf60aea5f)
 
 
 
