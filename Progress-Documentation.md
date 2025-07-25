@@ -5,7 +5,12 @@ Starting construction on robot frame [ 24/07/25 ]
 
 Printed remaining L bracket and it's parts
 
-Screwed put onto the motors
+![1000061599](https://github.com/user-attachments/assets/15ae0416-4dc4-48ba-9779-f2549311c43f)
+
+
+Screwed nuts onto the motors
+
+![1000061598](https://github.com/user-attachments/assets/08317991-b2b8-480f-9e6f-87e14ebaf0d6)
 
 
 Looked for wheel attachment method
@@ -16,19 +21,38 @@ Until I remembered I have spare wheels from worldskills and roboclash
 So I have 2 wheel variants now
 Omni-wheel and a basic wheel
 
+![1000061597](https://github.com/user-attachments/assets/ed282ef0-fbc5-48f8-9d6b-ce567b9bda3e)
+
+Then my caster wheel arrived and it's way shorter than the basic wheel.
+
+![1000061595](https://github.com/user-attachments/assets/ae1137ea-8ac1-44b9-8fd5-466bf60aea5f)
+
+
+
 The sizes are different so the method of attaching caster wheels needs to account for it
+
+![1000061594](https://github.com/user-attachments/assets/c1e0bfeb-04cf-4790-a11b-6f874ad90d55)
+
 
 
 I then drilled and melted some holes into the frame to allow the zip ties and wiring to go through
 
-Then my caster wheel arrived and it's way shorter than the basic wheel.
+
+![1000061596](https://github.com/user-attachments/assets/2086af64-cf38-4a9a-8141-48750292ae8c)
+
+
+
+
 
 I was about to 3d print height adjustments when my dad suggested to use bolts and nuts for an easier height adjustment mechanism.
 
 So I assembled the frame halfway.
 
 
-I will focus on electrical and software components again soon.
+![1000061593](https://github.com/user-attachments/assets/ea093fc1-f5dd-45a3-a817-c96259f6f2a0)
+
+
+I will focus on electrical and software components again next.
 
 
 
