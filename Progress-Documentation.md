@@ -1,4 +1,13 @@
 <br/><br/><br/>
+Setting up for the next steps [ 01/09/25 ]
+----------------------------------
+
+
+
+
+
+
+<br/><br/><br/>
 Starting construction on robot frame [ 24/07/25 ]
 ----------------------------------
 
