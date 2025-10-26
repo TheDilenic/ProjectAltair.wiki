@@ -4,9 +4,12 @@ Here I will be posting the progress and documentation of how this project develo
 
 It's my first time doing something proper like this so it'll be nice to see its evolution.
 
+For Markdown Emojis:
+https://gist.github.com/rxaviers/7360908
+
 <br/><br/><br/><br/>
 
-cool alert stuff
+Markdown Alerts Template
 -
 
 > [!NOTE]
