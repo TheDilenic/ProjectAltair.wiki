@@ -57,8 +57,8 @@ I was about to 3d print height adjustments when my dad suggested to use bolts an
 
 So I assembled the frame halfway.
 
+<img src="![1000061593](https://github.com/user-attachments/assets/ea093fc1-f5dd-45a3-a817-c96259f6f2a0)" alt="drawing" height="400" width="400"/>
 
-![1000061593](https://github.com/user-attachments/assets/ea093fc1-f5dd-45a3-a817-c96259f6f2a0)
 
 
 I will focus on electrical and software components again next.
