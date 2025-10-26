@@ -173,7 +173,7 @@ L-Bracket w/ motor and w/o motor.
 
 <br/>
 
-<img width="1100" height="385" alt="asdf" src="https://github.com/user-attachments/assets/512d6280-02d7-48e5-bb18-974d6c8610a3" />
+<img width="1000" height="385" alt="asdf" src="https://github.com/user-attachments/assets/512d6280-02d7-48e5-bb18-974d6c8610a3" />
 
 Also made a split version to reduce printing time.
 
@@ -210,7 +210,7 @@ My keyboard inputs are recognised and the `/cmd_vel` output is read.
 
 But it doesn't transfer over to gazebo for some reason.
 
-<img width="73" height="111" alt="Screenshot 2025-07-19 173004" src="https://github.com/user-attachments/assets/a0a2cbe2-f6fd-42c6-af82-4c01e764dd8e" />
+<img width="93" height="141" alt="Screenshot 2025-07-19 173004" src="https://github.com/user-attachments/assets/a0a2cbe2-f6fd-42c6-af82-4c01e764dd8e" />
 
 
 So the problem was that I put `/diff_cont/cmd_vel_unstamped` as a ROS topic name in my files, but there's nothing in the code which links to it.
@@ -226,7 +226,8 @@ Code Source: https://www.reddit.com/r/ROS/comments/19dcfk8/robot_doesnt_move_usi
 <br/>
 Now at least I can move the robot now.
 
-https://github.com/user-attachments/assets/f23fa3ff-6766-43f6-84c5-ffcbaa4b6b96
+<video src="https://github.com/user-attachments/assets/f23fa3ff-6766-43f6-84c5-ffcbaa4b6b96" width="600" height="385" alt="asdf"/>
+
 
 <br/>
 Removed friction from caster wheel
@@ -354,13 +355,13 @@ A working basic model on RViz2 with simple wheel control.
 <br/><br/><br/>
 Concept Design [ Earlier half of 2025 ]
 ----------------------------------
-<img src="https://github.com/user-attachments/assets/bedf7570-251a-4fb9-aafa-b51f87876897" alt="concept" height="400" width="550"/>
+<img src="https://github.com/user-attachments/assets/bedf7570-251a-4fb9-aafa-b51f87876897" alt="concept" height="400" width="700"/>
 
 
 Simple wheel placement. Differential Drive Robot with 4 auxiliary wheels
 <br/><br/>
 
-<img src="https://github.com/user-attachments/assets/72edfa04-a3a8-46bb-b01f-2b0b1f718ac8" alt="wheel plan" height="400" width="550"/>
+<img src="https://github.com/user-attachments/assets/72edfa04-a3a8-46bb-b01f-2b0b1f718ac8" alt="wheel plan" height="400" width="400"/>
 
 
 Layering plan. Each layer would hold specific components with general storage at the top layers. No fixed height yet.
