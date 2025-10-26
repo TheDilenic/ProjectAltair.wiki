@@ -14,13 +14,12 @@ Starting construction on robot frame [ 24/07/25 ]
 
 Printed remaining L bracket and it's parts
 
-![1000061599](https://github.com/user-attachments/assets/15ae0416-4dc4-48ba-9779-f2549311c43f)
 
+<img src="https://github.com/user-attachments/assets/15ae0416-4dc4-48ba-9779-f2549311c43f" alt="L-Bracket" height="400" width="500"/>
 
 Screwed nuts onto the motors
 
-![1000061598](https://github.com/user-attachments/assets/08317991-b2b8-480f-9e6f-87e14ebaf0d6)
-
+<img src="https://github.com/user-attachments/assets/08317991-b2b8-480f-9e6f-87e14ebaf0d6" alt="omni*basic" height="400" width="500"/>
 
 Looked for wheel attachment method
 I was planning to make/buy wheel hubs to attach to 3d printed wheels
@@ -30,25 +29,26 @@ Until I remembered I have spare wheels from worldskills and roboclash
 So I have 2 wheel variants now
 Omni-wheel and a basic wheel
 
-![1000061597](https://github.com/user-attachments/assets/ed282ef0-fbc5-48f8-9d6b-ce567b9bda3e)
+
+<img src="https://github.com/user-attachments/assets/ed282ef0-fbc5-48f8-9d6b-ce567b9bda3e" alt="omni*basic" height="400" width="500"/>
 
 Then my caster wheel arrived and it's way shorter than the basic wheel.
 
-![1000061594](https://github.com/user-attachments/assets/c1e0bfeb-04cf-4790-a11b-6f874ad90d55)
 
+<img src="https://github.com/user-attachments/assets/c1e0bfeb-04cf-4790-a11b-6f874ad90d55" alt="caster*basic" height="400" width="500"/>
 
 
 The sizes are different so the method of attaching caster wheels needs to account for it
 
 
-![1000061596](https://github.com/user-attachments/assets/2086af64-cf38-4a9a-8141-48750292ae8c)
 
+<img src="https://github.com/user-attachments/assets/2086af64-cf38-4a9a-8141-48750292ae8c" alt="caster" height="400" width="500"/>
 
 
 I then drilled and melted some holes into the frame to allow the zip ties and wiring to go through
 
-![1000061595](https://github.com/user-attachments/assets/ae1137ea-8ac1-44b9-8fd5-466bf60aea5f)
 
+<img src="https://github.com/user-attachments/assets/ae1137ea-8ac1-44b9-8fd5-466bf60aea5f" alt="hole drilling" height="400" width="500"/>
 
 
 
@@ -57,7 +57,8 @@ I was about to 3d print height adjustments when my dad suggested to use bolts an
 
 So I assembled the frame halfway.
 
-<img src="https://github.com/user-attachments/assets/ea093fc1-f5dd-45a3-a817-c96259f6f2a0" alt="drawing" height="400" width="400"/>
+
+<img src="https://github.com/user-attachments/assets/ea093fc1-f5dd-45a3-a817-c96259f6f2a0" alt="frame assembly" height="400" width="500"/>
 
 
 
