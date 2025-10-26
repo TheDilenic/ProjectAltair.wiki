@@ -1,8 +1,9 @@
 <br/><br/><br/>
-Setting up for the next steps [ 01/09/25 ]
+Setting up for the next steps [ 26/10/25 ]
 ----------------------------------
 
-
+After a few months of no progress due to school and other stuff.
+I'm recontinuing this project on a weekly basis.
 
 
 
@@ -292,7 +293,7 @@ The mismatch of versions was the cause of my problems which I fortunately am abl
 
 So I switched back to the previous Ubuntu 24.04 VM and my ROS-Gazebo connection finally works.
 
-<img width="1210" height="665" alt="gazebo finally works" src="https://github.com/user-attachments/assets/9c621248-43ed-40a9-90d2-591bbf031792" />
+<img width="605" height="333" alt="gazebo finally works" src="https://github.com/user-attachments/assets/9c621248-43ed-40a9-90d2-591bbf031792" />
 
 
 Now I can start on furthering my progress.
@@ -342,7 +343,7 @@ Additional Sites:
 <br/>
 Finished 2/23 of 'Building a mobile robot' playlist by Articulated Robotics.
 
-<img width="1184" height="667" alt="Screenshot 2025-07-18 235308" src="https://github.com/user-attachments/assets/68e6ff61-aca7-49a3-8046-2c038b65467e" />
+<img width="600" height="300" alt="Screenshot 2025-07-18 235308" src="https://github.com/user-attachments/assets/68e6ff61-aca7-49a3-8046-2c038b65467e" />
 
 
 A working basic model on RViz2 with simple wheel control.
@@ -350,27 +351,33 @@ A working basic model on RViz2 with simple wheel control.
 <br/><br/><br/>
 Concept Design [ Earlier half of 2025 ]
 ----------------------------------
-![6325428435853363926](https://github.com/user-attachments/assets/bedf7570-251a-4fb9-aafa-b51f87876897)
+<img src="https://github.com/user-attachments/assets/bedf7570-251a-4fb9-aafa-b51f87876897" alt="concept" height="400" width="550"/>
+
 
 Simple wheel placement. Differential Drive Robot with 4 auxiliary wheels
 <br/><br/>
 
-![6325428435853363925](https://github.com/user-attachments/assets/72edfa04-a3a8-46bb-b01f-2b0b1f718ac8)
+<img src="https://github.com/user-attachments/assets/72edfa04-a3a8-46bb-b01f-2b0b1f718ac8" alt="wheel plan" height="400" width="550"/>
+
 
 Layering plan. Each layer would hold specific components with general storage at the top layers. No fixed height yet.
 <br/><br/>
 
-![6325428435853363927](https://github.com/user-attachments/assets/1e7089c7-8036-414a-a0d2-86ee3c26b7cf)
+<img src="https://github.com/user-attachments/assets/1e7089c7-8036-414a-a0d2-86ee3c26b7cf" alt="layering plan" height="400" width="550"/>
+
 
 Simplified To-Do Plan.
 <br/><br/>
 
-![6325428435853363929](https://github.com/user-attachments/assets/7027fce7-36da-4630-8fc9-9e6611a2b69d)
+
+<img src="https://github.com/user-attachments/assets/7027fce7-36da-4630-8fc9-9e6611a2b69d" alt="old to-do plan" height="400" width="550"/>
 
 Door measurements to gauge maximum robot size.
 <br/><br/>
 
-![6325428435853363928](https://github.com/user-attachments/assets/de38654f-2387-4da5-b8ac-d62330c1f8f0)
+
+<img src="https://github.com/user-attachments/assets/de38654f-2387-4da5-b8ac-d62330c1f8f0" alt="door" height="400" width="550"/>
+
 
 Current problems I'm facing at this point in time.
 <br/><br/>
