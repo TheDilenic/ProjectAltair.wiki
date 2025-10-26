@@ -226,8 +226,7 @@ Code Source: https://www.reddit.com/r/ROS/comments/19dcfk8/robot_doesnt_move_usi
 <br/>
 Now at least I can move the robot now.
 
-<video src="https://github.com/user-attachments/assets/f23fa3ff-6766-43f6-84c5-ffcbaa4b6b96" width="600" height="385" alt="asdf"/>
-
+https://github.com/user-attachments/assets/f23fa3ff-6766-43f6-84c5-ffcbaa4b6b96
 
 <br/>
 Removed friction from caster wheel
