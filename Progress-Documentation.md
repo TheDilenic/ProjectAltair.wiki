@@ -5,7 +5,10 @@ Setting up for the next steps [ 26/10/25 ]
 After a few months of no progress due to school and other stuff.
 I'm recontinuing this project on a weekly basis.
 
+I reduced the wiki images sizes to get myself to start the project again.
 
+Below is the electrical plan I drew out for the robot.
+<img src="https://github.com/user-attachments/assets/758a6878-182f-4182-9d3c-9592f3992e87" alt="L-Bracket" height="400" width="550"/>
 
 
 <br/><br/><br/>
